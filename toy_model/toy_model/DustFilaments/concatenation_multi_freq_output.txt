@@ -1,0 +1,79 @@
+(torch-env) [hshao@della-r3c3n15 DustFilaments]$ python concatenate_patches_and_compute_stats.py --multi-freq
+
+================================================================================
+MULTI-FREQUENCY PATCH CONCATENATION
+================================================================================
+
+------------------------------------------------------------
+Processing 95 GHz frequency
+------------------------------------------------------------
+Loading 95 GHz patch files...
+  Loaded sim1-50_freq95_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim51-100_freq95_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim101-150_freq95_all_patches.npy: shape (64000, 128, 128)
+
+Concatenating 3 patch arrays for 95 GHz...
+Concatenated 95 GHz patches shape: (192000, 128, 128)
+Deleting individual files to save storage space...
+  Deleted: sim1-50_freq95_all_patches.npy
+  Deleted: sim51-100_freq95_all_patches.npy
+  Deleted: sim101-150_freq95_all_patches.npy
+Saving concatenated array to: /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments/concatenated_all_patches_freq95.npy
+Saved: /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments/concatenated_all_patches_freq95.npy
+Created symbolic link: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_freq95.npy -> /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments/concatenated_all_patches_freq95.npy
+Total patches: 192,000
+Patch dimensions: 128x128
+Data range: [-3.34e-02, 3.31e-02]
+
+------------------------------------------------------------
+Processing 145 GHz frequency
+------------------------------------------------------------
+Loading 145 GHz patch files...
+  Loaded sim1-50_freq145_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim51-100_freq145_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim101-150_freq145_all_patches.npy: shape (64000, 128, 128)
+
+Concatenating 3 patch arrays for 145 GHz...
+Concatenated 145 GHz patches shape: (192000, 128, 128)
+Deleting individual files to save storage space...
+  Deleted: sim1-50_freq145_all_patches.npy
+  Deleted: sim51-100_freq145_all_patches.npy
+  Deleted: sim101-150_freq145_all_patches.npy
+Saving concatenated array to: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_freq145.npy
+Saved: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_freq145.npy
+Total patches: 192,000
+Patch dimensions: 128x128
+Data range: [-7.66e-02, 7.09e-02]
+
+------------------------------------------------------------
+Processing 220 GHz frequency
+------------------------------------------------------------
+Loading 220 GHz patch files...
+  Loaded sim1-50_freq220_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim51-100_freq220_all_patches.npy: shape (64000, 128, 128)
+  Loaded sim101-150_freq220_all_patches.npy: shape (64000, 128, 128)
+
+Concatenating 3 patch arrays for 220 GHz...                                  
+Concatenated 220 GHz patches shape: (192000, 128, 128)                       
+Deleting individual files to save storage space...                           
+  Deleted: sim1-50_freq220_all_patches.npy                                   
+  Deleted: sim51-100_freq220_all_patches.npy                                 
+  Deleted: sim101-150_freq220_all_patches.npy                                
+Saving concatenated array to: /tigress/hshao/DustFilaments_data/concatenated_
+patches/concatenated_all_patches_freq220.npy                                 
+Saved: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_al
+l_patches_freq220.npy                                                        
+Total patches: 192,000                                                       
+Patch dimensions: 128x128                                                    
+Data range: [-2.36e-01, 2.07e-01]     
+
+** concatenated 270 in same manner previously, during test mode **
+
+MULTI-FREQUENCY CONCATENATION COMPLETED!
+Generated files:
+  - concatenated_all_patches_freq95.npy (saved to: /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments)
+    └── Symlink created: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_freq95.npy
+  - concatenated_all_patches_freq145.npy (saved to: /tigress/hshao/DustFilaments_data/concatenated_patches)
+  - concatenated_all_patches_freq220.npy (saved to: /tigress/hshao/DustFilaments_data/concatenated_patches)
+  - concatenated_all_patches_freq270.npy (saved to: /tigress/hshao/DustFilaments_data/concatenated_patches)
+================================================================================

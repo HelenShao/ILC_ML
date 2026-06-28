@@ -1,0 +1,19 @@
+Metrics for d12_scaling model (train_size=44)
+==================================================
+
+Normalization Statistics:
+Input - Mean: 0.000000, Std: 1.000000
+Target - Mean: 0.000000, Std: 1.000000
+
+TRAIN SET METRICS:
+MSE: 0.651109
+Correlation: 0.999009
+
+VAL SET METRICS:
+MSE: 0.677877
+Correlation: 0.998927
+
+TEST SET METRICS:
+MSE: 0.570134
+Correlation: 0.998987
+

@@ -1,0 +1,19 @@
+Metrics for scale_mod model (train_size=200)
+==================================================
+
+Normalization Statistics:
+Input - Mean: -0.000000, Std: 0.504657
+Target - Mean: 0.006618, Std: 0.764856
+
+TRAIN SET METRICS:
+MSE: 0.166148
+Correlation: 0.778324
+
+VAL SET METRICS:
+MSE: 0.640444
+Correlation: 0.171932
+
+TEST SET METRICS:
+MSE: 0.707213
+Correlation: 0.166806
+

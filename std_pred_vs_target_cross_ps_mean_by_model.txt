@@ -1,0 +1,3 @@
+model_identifier	mean_std_pred_vs_target_cross_ps_over_ell	source_npz
+evaluation	4.8609898093e-01	/scratch/gpfs/JDUNKLEY/hshao/ILC_ML/toy_model/toy_model/DustFilaments/new_patches/new_patches/transfer_learning_results_norm_target/evaluation/evaluation_results.npz
+evaluation	4.1160019699e-01	/scratch/gpfs/JDUNKLEY/hshao/ILC_ML/toy_model/toy_model/DustFilaments/new_patches/new_patches/transfer_learning_results_norm_train/evaluation/evaluation_results.npz

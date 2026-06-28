@@ -1,0 +1,46 @@
+Detailed Metrics for DustFilaments model (Filtered)
+============================================================
+
+Model Configuration:
+Normalization: False
+In channels: 1
+Out channels: 1
+Feature dims: [32, 64, 128, 256, 512]
+Negative slope: 0.01
+
+Visualization Configuration:
+Correlation threshold: 0.8
+
+TRAIN SET METRICS:
+Total samples: 101376
+Mean MSE: 0.000316
+Std MSE: 0.000208
+Mean Correlation: 0.481534
+Std Correlation: 0.238379
+Min Correlation: -0.599220
+Max Correlation: 0.972176
+Samples with corr > 0.8: 6375
+Percentage above threshold: 6.29%
+
+VALIDATION SET METRICS:
+Total samples: 12672
+Mean MSE: 0.000371
+Std MSE: 0.000272
+Mean Correlation: 0.422902
+Std Correlation: 0.263413
+Min Correlation: -0.721136
+Max Correlation: 0.958935
+Samples with corr > 0.8: 608
+Percentage above threshold: 4.80%
+
+TEST SET METRICS:
+Total samples: 12672
+Mean MSE: 0.000375
+Std MSE: 0.000274
+Mean Correlation: 0.416971
+Std Correlation: 0.265963
+Min Correlation: -0.765215
+Max Correlation: 0.966362
+Samples with corr > 0.8: 546
+Percentage above threshold: 4.31%
+

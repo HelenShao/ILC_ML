@@ -1,0 +1,30 @@
+ILC Performance Summary Across Train/Valid/Test Splits
+============================================================
+
+TRAIN DATASET SUMMARY:
+------------------------------
+MSE: 6.20e-08 ± 4.96e-08
+MAE: 1.85e-04 ± 7.12e-05
+Relative MSE: 0.0000 ± 0.0000
+Spatial Correlation: 1.0000 ± 0.0000
+Correlation > 0.9: 20/20 (100.0%)
+Correlation > 0.95: 20/20 (100.0%)
+
+VALID DATASET SUMMARY:
+------------------------------
+MSE: 8.17e-08 ± 7.06e-08
+MAE: 2.13e-04 ± 1.01e-04
+Relative MSE: 0.0000 ± 0.0000
+Spatial Correlation: 1.0000 ± 0.0000
+Correlation > 0.9: 20/20 (100.0%)
+Correlation > 0.95: 20/20 (100.0%)
+
+TEST DATASET SUMMARY:
+------------------------------
+MSE: 4.92e-08 ± 3.69e-08
+MAE: 1.64e-04 ± 7.22e-05
+Relative MSE: 0.0000 ± 0.0000
+Spatial Correlation: 1.0000 ± 0.0000
+Correlation > 0.9: 20/20 (100.0%)
+Correlation > 0.95: 20/20 (100.0%)
+

@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,min_val_loss,lr,gpu_mem,sys_mem,time_per_epoch
+1,149.730957,663.184448,663.184448

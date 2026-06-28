@@ -1,0 +1,26 @@
+# From the toy_model directory
+cd /scratch/gpfs/hshao/ILC_ML/toy_model
+
+# Run for each experiment size
+python visualize_results.py --train_size 100 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 150 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 200 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 500 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 1000 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 2000 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 5000 --model_type scale_mod --num_samples 10
+python visualize_results.py --train_size 10000 --model_type scale_mod --num_samples 10
+
+------------------------------------------------------------------------------------------------------------------------------------
+cd /scratch/gpfs/hshao/ILC_ML/toy_model
+python analyze_results.py
+
+overfitting_analysis.png with two plots:
+Top plot: Training and validation losses vs training size
+Bottom plot: Overfitting gap vs training size
+Both plots use logarithmic scale for training size
+
+overfitting_analysis.txt containing:
+Optimal training size (based on smallest overfitting gap)
+Detailed metrics for the optimal size
+Metrics for all training sizes

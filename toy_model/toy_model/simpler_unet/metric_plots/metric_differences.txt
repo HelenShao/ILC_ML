@@ -1,0 +1,19 @@
+Percentage Differences Between Validation and Training Metrics
+============================================================
+
+Number of Patches: 100
+MSE Difference: 215.58% (Val: 0.526, Train: 0.167)
+Correlation Difference: -80.83% (Val: 0.151, Train: 0.789)
+------------------------------------------------------------
+Number of Patches: 150
+MSE Difference: 486.46% (Val: 0.673, Train: 0.115)
+Correlation Difference: -83.08% (Val: 0.144, Train: 0.853)
+------------------------------------------------------------
+Number of Patches: 1000
+MSE Difference: 356.22% (Val: 0.595, Train: 0.130)
+Correlation Difference: -62.32% (Val: 0.315, Train: 0.835)
+------------------------------------------------------------
+Number of Patches: 2000
+MSE Difference: 254.99% (Val: 0.507, Train: 0.143)
+Correlation Difference: -48.98% (Val: 0.416, Train: 0.815)
+------------------------------------------------------------

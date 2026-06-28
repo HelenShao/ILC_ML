@@ -1,0 +1,32 @@
+Metrics for DustFilaments model
+==================================================
+
+Model Configuration:
+Normalization: False
+In channels: 1
+Out channels: 1
+Feature dims: [32, 64, 128, 256, 512, 1024]
+Negative slope: 0.01
+
+Subsampling Configuration:
+Subsample size per dataset: 10000000000
+Total samples used for metrics: 30000000000
+
+TRAIN SET METRICS (based on 10000000000 samples):
+MSE: 0.000317
+Spatial Correlation: 0.489773
+Mean Cross-Spectrum (across patches): 0.518853
+Mean Cross-Spectrum (across ell): 0.518853
+
+VAL SET METRICS (based on 10000000000 samples):
+MSE: 0.000351
+Spatial Correlation: 0.451780
+Mean Cross-Spectrum (across patches): 0.490865
+Mean Cross-Spectrum (across ell): 0.490865
+
+TEST SET METRICS (based on 10000000000 samples):
+MSE: 0.000352
+Spatial Correlation: 0.451801
+Mean Cross-Spectrum (across patches): 0.491201
+Mean Cross-Spectrum (across ell): 0.491201
+

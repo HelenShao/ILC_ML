@@ -1,0 +1,27 @@
+Metrics for DustFilaments model (using first 126720 patches)
+============================================================
+
+Model Configuration:
+Normalization: False
+In channels: 1
+Out channels: 1
+Feature dims: [32, 64, 128, 256, 512]
+Negative slope: 0.01
+
+Data Configuration:
+Using first 126720 patches from full dataset
+Subsample size per dataset: 1000000
+Total samples used for metrics: 3000000
+
+TRAIN SET METRICS (based on 1000000 samples):
+MSE: 0.000316
+Correlation: 0.481534
+
+VAL SET METRICS (based on 1000000 samples):
+MSE: 0.000371
+Correlation: 0.422902
+
+TEST SET METRICS (based on 1000000 samples):
+MSE: 0.000375
+Correlation: 0.416971
+

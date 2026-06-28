@@ -1,0 +1,923 @@
+
+================================================================================
+Processing simulations 0 to 150 at 95 GHz
+FULL MODE: Processing all files
+================================================================================
+Using local data directory: /scratch/gpfs/hshao/ILC_ML/DustFilaments/nside1024/calibrated_sims/multi_freq_output
+Found 150 subdirectories for simulations 0-150
+  sim_60_pop475785: 1 FITS files at 95 GHz
+  sim_68_pop59123670: 1 FITS files at 95 GHz
+  sim_36_pop380901499: 1 FITS files at 95 GHz
+  sim_39_pop137510374: 1 FITS files at 95 GHz
+  sim_89_pop124419771: 1 FITS files at 95 GHz
+  sim_31_pop333011250: 1 FITS files at 95 GHz
+  sim_112_pop447171536: 1 FITS files at 95 GHz
+  sim_65_pop148597872: 1 FITS files at 95 GHz
+  sim_76_pop350986318: 1 FITS files at 95 GHz
+  sim_40_pop194145906: 1 FITS files at 95 GHz
+  sim_117_pop672015168: 1 FITS files at 95 GHz
+  sim_56_pop652580190: 1 FITS files at 95 GHz
+  sim_66_pop478865013: 1 FITS files at 95 GHz
+  sim_43_pop443026460: 1 FITS files at 95 GHz
+  sim_37_pop53635849: 1 FITS files at 95 GHz
+  sim_22_pop85535695: 1 FITS files at 95 GHz
+  sim_110_pop75859124: 1 FITS files at 95 GHz
+  sim_91_pop14871260: 1 FITS files at 95 GHz
+  sim_72_pop346705680: 1 FITS files at 95 GHz
+  sim_32_pop560513415: 1 FITS files at 95 GHz
+  sim_95_pop11749570: 1 FITS files at 95 GHz
+  sim_58_pop593812247: 1 FITS files at 95 GHz
+  sim_113_pop4253667: 1 FITS files at 95 GHz
+  sim_139_pop47536138: 1 FITS files at 95 GHz
+  sim_134_pop81053492: 1 FITS files at 95 GHz
+  sim_143_pop728705692: 1 FITS files at 95 GHz
+  sim_120_pop207210900: 1 FITS files at 95 GHz
+  sim_44_pop15870246: 1 FITS files at 95 GHz
+  sim_98_pop260098012: 1 FITS files at 95 GHz
+  sim_135_pop28923786: 1 FITS files at 95 GHz
+  sim_100_pop379421852: 1 FITS files at 95 GHz
+  sim_106_pop517278346: 1 FITS files at 95 GHz
+  sim_12_pop74962562: 1 FITS files at 95 GHz
+  sim_16_pop191472910: 1 FITS files at 95 GHz
+  sim_108_pop222358457: 1 FITS files at 95 GHz
+  sim_28_pop85511997: 1 FITS files at 95 GHz
+  sim_7_pop428276584: 1 FITS files at 95 GHz
+  sim_59_pop78138945: 1 FITS files at 95 GHz
+  sim_15_pop249674103: 1 FITS files at 95 GHz
+  sim_150_pop166812723: 1 FITS files at 95 GHz
+  sim_83_pop297074223: 1 FITS files at 95 GHz
+  sim_21_pop330767595: 1 FITS files at 95 GHz
+  sim_34_pop74925493: 1 FITS files at 95 GHz
+  sim_94_pop178900170: 1 FITS files at 95 GHz
+  sim_74_pop942272450: 1 FITS files at 95 GHz
+  sim_88_pop148595408: 1 FITS files at 95 GHz
+  sim_96_pop224359375: 1 FITS files at 95 GHz
+  sim_142_pop282207966: 1 FITS files at 95 GHz
+  sim_8_pop163175110: 1 FITS files at 95 GHz
+  sim_126_pop97192134: 1 FITS files at 95 GHz
+  sim_27_pop63746840: 1 FITS files at 95 GHz
+  sim_118_pop400051840: 1 FITS files at 95 GHz
+  sim_90_pop422558463: 1 FITS files at 95 GHz
+  sim_75_pop676782276: 1 FITS files at 95 GHz
+  sim_93_pop540101128: 1 FITS files at 95 GHz
+  sim_146_pop395534524: 1 FITS files at 95 GHz
+  sim_33_pop250750456: 1 FITS files at 95 GHz
+  sim_18_pop155512730: 1 FITS files at 95 GHz
+  sim_64_pop327539170: 1 FITS files at 95 GHz
+  sim_57_pop227166762: 1 FITS files at 95 GHz
+  sim_138_pop34439483: 1 FITS files at 95 GHz
+  sim_148_pop616712961: 1 FITS files at 95 GHz
+  sim_19_pop905685237: 1 FITS files at 95 GHz
+  sim_111_pop327995736: 1 FITS files at 95 GHz
+  sim_9_pop207417028: 1 FITS files at 95 GHz
+  sim_115_pop814056033: 1 FITS files at 95 GHz
+  sim_3_pop73179260: 1 FITS files at 95 GHz
+  sim_38_pop379417388: 1 FITS files at 95 GHz
+  sim_77_pop92915914: 1 FITS files at 95 GHz
+  sim_51_pop466747708: 1 FITS files at 95 GHz
+  sim_35_pop922449600: 1 FITS files at 95 GHz
+  sim_53_pop150504480: 1 FITS files at 95 GHz
+  sim_62_pop139800024: 1 FITS files at 95 GHz
+  sim_71_pop515998969: 1 FITS files at 95 GHz
+  sim_132_pop30436172: 1 FITS files at 95 GHz
+  sim_4_pop229924032: 1 FITS files at 95 GHz
+  sim_78_pop19312776: 1 FITS files at 95 GHz
+  sim_101_pop215507736: 1 FITS files at 95 GHz
+  sim_127_pop315156387: 1 FITS files at 95 GHz
+  sim_13_pop120490418: 1 FITS files at 95 GHz
+  sim_103_pop118384074: 1 FITS files at 95 GHz
+  sim_86_pop118500532: 1 FITS files at 95 GHz
+  sim_85_pop347543048: 1 FITS files at 95 GHz
+  sim_123_pop487713780: 1 FITS files at 95 GHz
+  sim_23_pop30658600: 1 FITS files at 95 GHz
+  sim_124_pop433806940: 1 FITS files at 95 GHz
+  sim_121_pop559462200: 1 FITS files at 95 GHz
+  sim_102_pop139920846: 1 FITS files at 95 GHz
+  sim_140_pop338064144: 1 FITS files at 95 GHz
+  sim_6_pop113612271: 1 FITS files at 95 GHz
+  sim_119_pop204200348: 1 FITS files at 95 GHz
+  sim_141_pop8787548: 1 FITS files at 95 GHz
+  sim_73_pop171950016: 1 FITS files at 95 GHz
+  sim_26_pop770531265: 1 FITS files at 95 GHz
+  sim_133_pop54551697: 1 FITS files at 95 GHz
+  sim_128_pop489851775: 1 FITS files at 95 GHz
+  sim_87_pop234443209: 1 FITS files at 95 GHz
+  sim_105_pop662556500: 1 FITS files at 95 GHz
+  sim_17_pop271876200: 1 FITS files at 95 GHz
+  sim_137_pop519025968: 1 FITS files at 95 GHz
+  sim_61_pop220805010: 1 FITS files at 95 GHz
+  sim_122_pop276732520: 1 FITS files at 95 GHz
+  sim_109_pop1003224312: 1 FITS files at 95 GHz
+  sim_80_pop171919453: 1 FITS files at 95 GHz
+  sim_144_pop62595572: 1 FITS files at 95 GHz
+  sim_10_pop399887600: 1 FITS files at 95 GHz
+  sim_149_pop590176230: 1 FITS files at 95 GHz
+  sim_70_pop50649560: 1 FITS files at 95 GHz
+  sim_55_pop171680877: 1 FITS files at 95 GHz
+  sim_54_pop20207264: 1 FITS files at 95 GHz
+  sim_147_pop289389848: 1 FITS files at 95 GHz
+  sim_42_pop388607854: 1 FITS files at 95 GHz
+  sim_97_pop144049075: 1 FITS files at 95 GHz
+  sim_50_pop273899548: 1 FITS files at 95 GHz
+  sim_1_pop394086420: 1 FITS files at 95 GHz
+  sim_125_pop93965436: 1 FITS files at 95 GHz
+  sim_46_pop73778445: 1 FITS files at 95 GHz
+  sim_63_pop610324152: 1 FITS files at 95 GHz
+  sim_130_pop159144700: 1 FITS files at 95 GHz
+  sim_30_pop462880488: 1 FITS files at 95 GHz
+  sim_107_pop89221422: 1 FITS files at 95 GHz
+  sim_14_pop161589582: 1 FITS files at 95 GHz
+  sim_116_pop390222420: 1 FITS files at 95 GHz
+  sim_129_pop79931400: 1 FITS files at 95 GHz
+  sim_67_pop125017195: 1 FITS files at 95 GHz
+  sim_104_pop121973000: 1 FITS files at 95 GHz
+  sim_2_pop521026560: 1 FITS files at 95 GHz
+  sim_136_pop604989042: 1 FITS files at 95 GHz
+  sim_11_pop240097365: 1 FITS files at 95 GHz
+  sim_24_pop104989500: 1 FITS files at 95 GHz
+  sim_69_pop159729318: 1 FITS files at 95 GHz
+  sim_45_pop255817656: 1 FITS files at 95 GHz
+  sim_47_pop28194600: 1 FITS files at 95 GHz
+  sim_114_pop288722200: 1 FITS files at 95 GHz
+  sim_20_pop226887280: 1 FITS files at 95 GHz
+  sim_145_pop17552600: 1 FITS files at 95 GHz
+  sim_49_pop69000888: 1 FITS files at 95 GHz
+  sim_82_pop58260832: 1 FITS files at 95 GHz
+  sim_99_pop1930286: 1 FITS files at 95 GHz
+  sim_29_pop690646440: 1 FITS files at 95 GHz
+  sim_79_pop91562642: 1 FITS files at 95 GHz
+  sim_84_pop79557672: 1 FITS files at 95 GHz
+  sim_48_pop24265494: 1 FITS files at 95 GHz
+  sim_92_pop31319808: 1 FITS files at 95 GHz
+  sim_5_pop423712150: 1 FITS files at 95 GHz
+  sim_41_pop25264650: 1 FITS files at 95 GHz
+  sim_25_pop54646575: 1 FITS files at 95 GHz
+  sim_131_pop59570752: 1 FITS files at 95 GHz
+  sim_52_pop524544180: 1 FITS files at 95 GHz
+  sim_81_pop139963340: 1 FITS files at 95 GHz
+
+Found 150 FITS files at 95 GHz to process
+Files to be processed:
+  DustFilaments_TQU_sim_100_nside1024_nfil20Mil_pop379421852_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_10_nside1024_nfil20Mil_pop399887600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_11_nside1024_nfil20Mil_pop240097365_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_12_nside1024_nfil20Mil_pop74962562_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_13_nside1024_nfil20Mil_pop120490418_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_14_nside1024_nfil20Mil_pop161589582_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_15_nside1024_nfil20Mil_pop249674103_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_16_nside1024_nfil20Mil_pop191472910_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_17_nside1024_nfil20Mil_pop271876200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_18_nside1024_nfil20Mil_pop155512730_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_19_nside1024_nfil20Mil_pop905685237_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_1_nside1024_nfil20Mil_pop394086420_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_20_nside1024_nfil20Mil_pop226887280_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_21_nside1024_nfil20Mil_pop330767595_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_22_nside1024_nfil20Mil_pop85535695_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_23_nside1024_nfil20Mil_pop30658600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_24_nside1024_nfil20Mil_pop104989500_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_25_nside1024_nfil20Mil_pop54646575_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_26_nside1024_nfil20Mil_pop770531265_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_27_nside1024_nfil20Mil_pop63746840_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_28_nside1024_nfil20Mil_pop85511997_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_29_nside1024_nfil20Mil_pop690646440_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_2_nside1024_nfil20Mil_pop521026560_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_30_nside1024_nfil20Mil_pop462880488_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_31_nside1024_nfil20Mil_pop333011250_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_32_nside1024_nfil20Mil_pop560513415_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_33_nside1024_nfil20Mil_pop250750456_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_34_nside1024_nfil20Mil_pop74925493_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_35_nside1024_nfil20Mil_pop922449600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_36_nside1024_nfil20Mil_pop380901499_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_37_nside1024_nfil20Mil_pop53635849_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_38_nside1024_nfil20Mil_pop379417388_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_39_nside1024_nfil20Mil_pop137510374_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_3_nside1024_nfil20Mil_pop73179260_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_40_nside1024_nfil20Mil_pop194145906_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_41_nside1024_nfil20Mil_pop25264650_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_42_nside1024_nfil20Mil_pop388607854_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_43_nside1024_nfil20Mil_pop443026460_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_44_nside1024_nfil20Mil_pop15870246_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_45_nside1024_nfil20Mil_pop255817656_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_46_nside1024_nfil20Mil_pop73778445_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_47_nside1024_nfil20Mil_pop28194600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_48_nside1024_nfil20Mil_pop24265494_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_49_nside1024_nfil20Mil_pop69000888_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_4_nside1024_nfil20Mil_pop229924032_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_50_nside1024_nfil20Mil_pop273899548_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_51_nside1024_nfil20Mil_pop466747708_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_52_nside1024_nfil20Mil_pop524544180_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_53_nside1024_nfil20Mil_pop150504480_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_54_nside1024_nfil20Mil_pop20207264_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_55_nside1024_nfil20Mil_pop171680877_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_56_nside1024_nfil20Mil_pop652580190_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_57_nside1024_nfil20Mil_pop227166762_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_58_nside1024_nfil20Mil_pop593812247_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_59_nside1024_nfil20Mil_pop78138945_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_5_nside1024_nfil20Mil_pop423712150_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_60_nside1024_nfil20Mil_pop475785_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_61_nside1024_nfil20Mil_pop220805010_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_62_nside1024_nfil20Mil_pop139800024_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_63_nside1024_nfil20Mil_pop610324152_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_64_nside1024_nfil20Mil_pop327539170_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_65_nside1024_nfil20Mil_pop148597872_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_66_nside1024_nfil20Mil_pop478865013_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_67_nside1024_nfil20Mil_pop125017195_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_68_nside1024_nfil20Mil_pop59123670_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_69_nside1024_nfil20Mil_pop159729318_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_6_nside1024_nfil20Mil_pop113612271_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_70_nside1024_nfil20Mil_pop50649560_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_71_nside1024_nfil20Mil_pop515998969_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_72_nside1024_nfil20Mil_pop346705680_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_73_nside1024_nfil20Mil_pop171950016_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_74_nside1024_nfil20Mil_pop942272450_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_75_nside1024_nfil20Mil_pop676782276_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_76_nside1024_nfil20Mil_pop350986318_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_77_nside1024_nfil20Mil_pop92915914_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_78_nside1024_nfil20Mil_pop19312776_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_79_nside1024_nfil20Mil_pop91562642_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_7_nside1024_nfil20Mil_pop428276584_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_80_nside1024_nfil20Mil_pop171919453_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_81_nside1024_nfil20Mil_pop139963340_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_82_nside1024_nfil20Mil_pop58260832_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_83_nside1024_nfil20Mil_pop297074223_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_84_nside1024_nfil20Mil_pop79557672_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_85_nside1024_nfil20Mil_pop347543048_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_86_nside1024_nfil20Mil_pop118500532_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_87_nside1024_nfil20Mil_pop234443209_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_88_nside1024_nfil20Mil_pop148595408_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_89_nside1024_nfil20Mil_pop124419771_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_8_nside1024_nfil20Mil_pop163175110_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_90_nside1024_nfil20Mil_pop422558463_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_91_nside1024_nfil20Mil_pop14871260_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_92_nside1024_nfil20Mil_pop31319808_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_93_nside1024_nfil20Mil_pop540101128_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_94_nside1024_nfil20Mil_pop178900170_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_95_nside1024_nfil20Mil_pop11749570_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_96_nside1024_nfil20Mil_pop224359375_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_97_nside1024_nfil20Mil_pop144049075_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_98_nside1024_nfil20Mil_pop260098012_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_99_nside1024_nfil20Mil_pop1930286_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_9_nside1024_nfil20Mil_pop207417028_mag54321_f95p0.fits
+
+================================================================================
+FULL MODE: Processing all files
+================================================================================
+Files to be processed:
+  DustFilaments_TQU_sim_100_nside1024_nfil20Mil_pop379421852_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_10_nside1024_nfil20Mil_pop399887600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_11_nside1024_nfil20Mil_pop240097365_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_12_nside1024_nfil20Mil_pop74962562_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_13_nside1024_nfil20Mil_pop120490418_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_14_nside1024_nfil20Mil_pop161589582_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_15_nside1024_nfil20Mil_pop249674103_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_16_nside1024_nfil20Mil_pop191472910_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_17_nside1024_nfil20Mil_pop271876200_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_18_nside1024_nfil20Mil_pop155512730_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_19_nside1024_nfil20Mil_pop905685237_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_1_nside1024_nfil20Mil_pop394086420_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_20_nside1024_nfil20Mil_pop226887280_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_21_nside1024_nfil20Mil_pop330767595_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_22_nside1024_nfil20Mil_pop85535695_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_23_nside1024_nfil20Mil_pop30658600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_24_nside1024_nfil20Mil_pop104989500_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_25_nside1024_nfil20Mil_pop54646575_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_26_nside1024_nfil20Mil_pop770531265_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_27_nside1024_nfil20Mil_pop63746840_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_28_nside1024_nfil20Mil_pop85511997_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_29_nside1024_nfil20Mil_pop690646440_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_2_nside1024_nfil20Mil_pop521026560_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_30_nside1024_nfil20Mil_pop462880488_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_31_nside1024_nfil20Mil_pop333011250_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_32_nside1024_nfil20Mil_pop560513415_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_33_nside1024_nfil20Mil_pop250750456_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_34_nside1024_nfil20Mil_pop74925493_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_35_nside1024_nfil20Mil_pop922449600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_36_nside1024_nfil20Mil_pop380901499_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_37_nside1024_nfil20Mil_pop53635849_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_38_nside1024_nfil20Mil_pop379417388_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_39_nside1024_nfil20Mil_pop137510374_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_3_nside1024_nfil20Mil_pop73179260_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_40_nside1024_nfil20Mil_pop194145906_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_41_nside1024_nfil20Mil_pop25264650_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_42_nside1024_nfil20Mil_pop388607854_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_43_nside1024_nfil20Mil_pop443026460_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_44_nside1024_nfil20Mil_pop15870246_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_45_nside1024_nfil20Mil_pop255817656_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_46_nside1024_nfil20Mil_pop73778445_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_47_nside1024_nfil20Mil_pop28194600_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_48_nside1024_nfil20Mil_pop24265494_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_49_nside1024_nfil20Mil_pop69000888_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_4_nside1024_nfil20Mil_pop229924032_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_50_nside1024_nfil20Mil_pop273899548_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_51_nside1024_nfil20Mil_pop466747708_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_52_nside1024_nfil20Mil_pop524544180_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_53_nside1024_nfil20Mil_pop150504480_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_54_nside1024_nfil20Mil_pop20207264_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_55_nside1024_nfil20Mil_pop171680877_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_56_nside1024_nfil20Mil_pop652580190_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_57_nside1024_nfil20Mil_pop227166762_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_58_nside1024_nfil20Mil_pop593812247_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_59_nside1024_nfil20Mil_pop78138945_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_5_nside1024_nfil20Mil_pop423712150_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_60_nside1024_nfil20Mil_pop475785_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_61_nside1024_nfil20Mil_pop220805010_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_62_nside1024_nfil20Mil_pop139800024_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_63_nside1024_nfil20Mil_pop610324152_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_64_nside1024_nfil20Mil_pop327539170_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_65_nside1024_nfil20Mil_pop148597872_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_66_nside1024_nfil20Mil_pop478865013_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_67_nside1024_nfil20Mil_pop125017195_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_68_nside1024_nfil20Mil_pop59123670_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_69_nside1024_nfil20Mil_pop159729318_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_6_nside1024_nfil20Mil_pop113612271_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_70_nside1024_nfil20Mil_pop50649560_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_71_nside1024_nfil20Mil_pop515998969_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_72_nside1024_nfil20Mil_pop346705680_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_73_nside1024_nfil20Mil_pop171950016_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_74_nside1024_nfil20Mil_pop942272450_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_75_nside1024_nfil20Mil_pop676782276_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_76_nside1024_nfil20Mil_pop350986318_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_77_nside1024_nfil20Mil_pop92915914_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_78_nside1024_nfil20Mil_pop19312776_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_79_nside1024_nfil20Mil_pop91562642_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_7_nside1024_nfil20Mil_pop428276584_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_80_nside1024_nfil20Mil_pop171919453_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_81_nside1024_nfil20Mil_pop139963340_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_82_nside1024_nfil20Mil_pop58260832_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_83_nside1024_nfil20Mil_pop297074223_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_84_nside1024_nfil20Mil_pop79557672_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_85_nside1024_nfil20Mil_pop347543048_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_86_nside1024_nfil20Mil_pop118500532_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_87_nside1024_nfil20Mil_pop234443209_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_88_nside1024_nfil20Mil_pop148595408_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_89_nside1024_nfil20Mil_pop124419771_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_8_nside1024_nfil20Mil_pop163175110_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_90_nside1024_nfil20Mil_pop422558463_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_91_nside1024_nfil20Mil_pop14871260_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_92_nside1024_nfil20Mil_pop31319808_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_93_nside1024_nfil20Mil_pop540101128_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_94_nside1024_nfil20Mil_pop178900170_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_95_nside1024_nfil20Mil_pop11749570_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_96_nside1024_nfil20Mil_pop224359375_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_97_nside1024_nfil20Mil_pop144049075_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_98_nside1024_nfil20Mil_pop260098012_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_99_nside1024_nfil20Mil_pop1930286_mag54321_f95p0.fits
+  DustFilaments_TQU_sim_9_nside1024_nfil20Mil_pop207417028_mag54321_f95p0.fits
+
+Sorting files in lexicographic order...
+Files will be processed in this order:
+    1. DustFilaments_TQU_sim_100_nside1024_nfil20Mil_pop379421852_mag54321_f95p0.fits
+    2. DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f95p0.fits
+    3. DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f95p0.fits
+    4. DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f95p0.fits
+    5. DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f95p0.fits
+    6. DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f95p0.fits
+    7. DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f95p0.fits
+    8. DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f95p0.fits
+    9. DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f95p0.fits
+   10. DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f95p0.fits
+   11. DustFilaments_TQU_sim_10_nside1024_nfil20Mil_pop399887600_mag54321_f95p0.fits
+   12. DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f95p0.fits
+   13. DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f95p0.fits
+   14. DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f95p0.fits
+   15. DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f95p0.fits
+   16. DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f95p0.fits
+   17. DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f95p0.fits
+   18. DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f95p0.fits
+   19. DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f95p0.fits
+   20. DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f95p0.fits
+   21. DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f95p0.fits
+   22. DustFilaments_TQU_sim_11_nside1024_nfil20Mil_pop240097365_mag54321_f95p0.fits
+   23. DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f95p0.fits
+   24. DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f95p0.fits
+   25. DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f95p0.fits
+   26. DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f95p0.fits
+   27. DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f95p0.fits
+   28. DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f95p0.fits
+   29. DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f95p0.fits
+   30. DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f95p0.fits
+   31. DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f95p0.fits
+   32. DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f95p0.fits
+   33. DustFilaments_TQU_sim_12_nside1024_nfil20Mil_pop74962562_mag54321_f95p0.fits
+   34. DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f95p0.fits
+   35. DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f95p0.fits
+   36. DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f95p0.fits
+   37. DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f95p0.fits
+   38. DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f95p0.fits
+   39. DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f95p0.fits
+   40. DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f95p0.fits
+   41. DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f95p0.fits
+   42. DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f95p0.fits
+   43. DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f95p0.fits
+   44. DustFilaments_TQU_sim_13_nside1024_nfil20Mil_pop120490418_mag54321_f95p0.fits
+   45. DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f95p0.fits
+   46. DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f95p0.fits
+   47. DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f95p0.fits
+   48. DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f95p0.fits
+   49. DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f95p0.fits
+   50. DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f95p0.fits
+   51. DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f95p0.fits
+   52. DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f95p0.fits
+   53. DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f95p0.fits
+   54. DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f95p0.fits
+   55. DustFilaments_TQU_sim_14_nside1024_nfil20Mil_pop161589582_mag54321_f95p0.fits
+   56. DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f95p0.fits
+   57. DustFilaments_TQU_sim_15_nside1024_nfil20Mil_pop249674103_mag54321_f95p0.fits
+   58. DustFilaments_TQU_sim_16_nside1024_nfil20Mil_pop191472910_mag54321_f95p0.fits
+   59. DustFilaments_TQU_sim_17_nside1024_nfil20Mil_pop271876200_mag54321_f95p0.fits
+   60. DustFilaments_TQU_sim_18_nside1024_nfil20Mil_pop155512730_mag54321_f95p0.fits
+   61. DustFilaments_TQU_sim_19_nside1024_nfil20Mil_pop905685237_mag54321_f95p0.fits
+   62. DustFilaments_TQU_sim_1_nside1024_nfil20Mil_pop394086420_mag54321_f95p0.fits
+   63. DustFilaments_TQU_sim_20_nside1024_nfil20Mil_pop226887280_mag54321_f95p0.fits
+   64. DustFilaments_TQU_sim_21_nside1024_nfil20Mil_pop330767595_mag54321_f95p0.fits
+   65. DustFilaments_TQU_sim_22_nside1024_nfil20Mil_pop85535695_mag54321_f95p0.fits
+   66. DustFilaments_TQU_sim_23_nside1024_nfil20Mil_pop30658600_mag54321_f95p0.fits
+   67. DustFilaments_TQU_sim_24_nside1024_nfil20Mil_pop104989500_mag54321_f95p0.fits
+   68. DustFilaments_TQU_sim_25_nside1024_nfil20Mil_pop54646575_mag54321_f95p0.fits
+   69. DustFilaments_TQU_sim_26_nside1024_nfil20Mil_pop770531265_mag54321_f95p0.fits
+   70. DustFilaments_TQU_sim_27_nside1024_nfil20Mil_pop63746840_mag54321_f95p0.fits
+   71. DustFilaments_TQU_sim_28_nside1024_nfil20Mil_pop85511997_mag54321_f95p0.fits
+   72. DustFilaments_TQU_sim_29_nside1024_nfil20Mil_pop690646440_mag54321_f95p0.fits
+   73. DustFilaments_TQU_sim_2_nside1024_nfil20Mil_pop521026560_mag54321_f95p0.fits
+   74. DustFilaments_TQU_sim_30_nside1024_nfil20Mil_pop462880488_mag54321_f95p0.fits
+   75. DustFilaments_TQU_sim_31_nside1024_nfil20Mil_pop333011250_mag54321_f95p0.fits
+   76. DustFilaments_TQU_sim_32_nside1024_nfil20Mil_pop560513415_mag54321_f95p0.fits
+   77. DustFilaments_TQU_sim_33_nside1024_nfil20Mil_pop250750456_mag54321_f95p0.fits
+   78. DustFilaments_TQU_sim_34_nside1024_nfil20Mil_pop74925493_mag54321_f95p0.fits
+   79. DustFilaments_TQU_sim_35_nside1024_nfil20Mil_pop922449600_mag54321_f95p0.fits
+   80. DustFilaments_TQU_sim_36_nside1024_nfil20Mil_pop380901499_mag54321_f95p0.fits
+   81. DustFilaments_TQU_sim_37_nside1024_nfil20Mil_pop53635849_mag54321_f95p0.fits
+   82. DustFilaments_TQU_sim_38_nside1024_nfil20Mil_pop379417388_mag54321_f95p0.fits
+   83. DustFilaments_TQU_sim_39_nside1024_nfil20Mil_pop137510374_mag54321_f95p0.fits
+   84. DustFilaments_TQU_sim_3_nside1024_nfil20Mil_pop73179260_mag54321_f95p0.fits
+   85. DustFilaments_TQU_sim_40_nside1024_nfil20Mil_pop194145906_mag54321_f95p0.fits
+   86. DustFilaments_TQU_sim_41_nside1024_nfil20Mil_pop25264650_mag54321_f95p0.fits
+   87. DustFilaments_TQU_sim_42_nside1024_nfil20Mil_pop388607854_mag54321_f95p0.fits
+   88. DustFilaments_TQU_sim_43_nside1024_nfil20Mil_pop443026460_mag54321_f95p0.fits
+   89. DustFilaments_TQU_sim_44_nside1024_nfil20Mil_pop15870246_mag54321_f95p0.fits
+   90. DustFilaments_TQU_sim_45_nside1024_nfil20Mil_pop255817656_mag54321_f95p0.fits
+   91. DustFilaments_TQU_sim_46_nside1024_nfil20Mil_pop73778445_mag54321_f95p0.fits
+   92. DustFilaments_TQU_sim_47_nside1024_nfil20Mil_pop28194600_mag54321_f95p0.fits
+   93. DustFilaments_TQU_sim_48_nside1024_nfil20Mil_pop24265494_mag54321_f95p0.fits
+   94. DustFilaments_TQU_sim_49_nside1024_nfil20Mil_pop69000888_mag54321_f95p0.fits
+   95. DustFilaments_TQU_sim_4_nside1024_nfil20Mil_pop229924032_mag54321_f95p0.fits
+   96. DustFilaments_TQU_sim_50_nside1024_nfil20Mil_pop273899548_mag54321_f95p0.fits
+   97. DustFilaments_TQU_sim_51_nside1024_nfil20Mil_pop466747708_mag54321_f95p0.fits
+   98. DustFilaments_TQU_sim_52_nside1024_nfil20Mil_pop524544180_mag54321_f95p0.fits
+   99. DustFilaments_TQU_sim_53_nside1024_nfil20Mil_pop150504480_mag54321_f95p0.fits
+  100. DustFilaments_TQU_sim_54_nside1024_nfil20Mil_pop20207264_mag54321_f95p0.fits
+  101. DustFilaments_TQU_sim_55_nside1024_nfil20Mil_pop171680877_mag54321_f95p0.fits
+  102. DustFilaments_TQU_sim_56_nside1024_nfil20Mil_pop652580190_mag54321_f95p0.fits
+  103. DustFilaments_TQU_sim_57_nside1024_nfil20Mil_pop227166762_mag54321_f95p0.fits
+  104. DustFilaments_TQU_sim_58_nside1024_nfil20Mil_pop593812247_mag54321_f95p0.fits
+  105. DustFilaments_TQU_sim_59_nside1024_nfil20Mil_pop78138945_mag54321_f95p0.fits
+  106. DustFilaments_TQU_sim_5_nside1024_nfil20Mil_pop423712150_mag54321_f95p0.fits
+  107. DustFilaments_TQU_sim_60_nside1024_nfil20Mil_pop475785_mag54321_f95p0.fits
+  108. DustFilaments_TQU_sim_61_nside1024_nfil20Mil_pop220805010_mag54321_f95p0.fits
+  109. DustFilaments_TQU_sim_62_nside1024_nfil20Mil_pop139800024_mag54321_f95p0.fits
+  110. DustFilaments_TQU_sim_63_nside1024_nfil20Mil_pop610324152_mag54321_f95p0.fits
+  111. DustFilaments_TQU_sim_64_nside1024_nfil20Mil_pop327539170_mag54321_f95p0.fits
+  112. DustFilaments_TQU_sim_65_nside1024_nfil20Mil_pop148597872_mag54321_f95p0.fits
+  113. DustFilaments_TQU_sim_66_nside1024_nfil20Mil_pop478865013_mag54321_f95p0.fits
+  114. DustFilaments_TQU_sim_67_nside1024_nfil20Mil_pop125017195_mag54321_f95p0.fits
+  115. DustFilaments_TQU_sim_68_nside1024_nfil20Mil_pop59123670_mag54321_f95p0.fits
+  116. DustFilaments_TQU_sim_69_nside1024_nfil20Mil_pop159729318_mag54321_f95p0.fits
+  117. DustFilaments_TQU_sim_6_nside1024_nfil20Mil_pop113612271_mag54321_f95p0.fits
+  118. DustFilaments_TQU_sim_70_nside1024_nfil20Mil_pop50649560_mag54321_f95p0.fits
+  119. DustFilaments_TQU_sim_71_nside1024_nfil20Mil_pop515998969_mag54321_f95p0.fits
+  120. DustFilaments_TQU_sim_72_nside1024_nfil20Mil_pop346705680_mag54321_f95p0.fits
+  121. DustFilaments_TQU_sim_73_nside1024_nfil20Mil_pop171950016_mag54321_f95p0.fits
+  122. DustFilaments_TQU_sim_74_nside1024_nfil20Mil_pop942272450_mag54321_f95p0.fits
+  123. DustFilaments_TQU_sim_75_nside1024_nfil20Mil_pop676782276_mag54321_f95p0.fits
+  124. DustFilaments_TQU_sim_76_nside1024_nfil20Mil_pop350986318_mag54321_f95p0.fits
+  125. DustFilaments_TQU_sim_77_nside1024_nfil20Mil_pop92915914_mag54321_f95p0.fits
+  126. DustFilaments_TQU_sim_78_nside1024_nfil20Mil_pop19312776_mag54321_f95p0.fits
+  127. DustFilaments_TQU_sim_79_nside1024_nfil20Mil_pop91562642_mag54321_f95p0.fits
+  128. DustFilaments_TQU_sim_7_nside1024_nfil20Mil_pop428276584_mag54321_f95p0.fits
+  129. DustFilaments_TQU_sim_80_nside1024_nfil20Mil_pop171919453_mag54321_f95p0.fits
+  130. DustFilaments_TQU_sim_81_nside1024_nfil20Mil_pop139963340_mag54321_f95p0.fits
+  131. DustFilaments_TQU_sim_82_nside1024_nfil20Mil_pop58260832_mag54321_f95p0.fits
+  132. DustFilaments_TQU_sim_83_nside1024_nfil20Mil_pop297074223_mag54321_f95p0.fits
+  133. DustFilaments_TQU_sim_84_nside1024_nfil20Mil_pop79557672_mag54321_f95p0.fits
+  134. DustFilaments_TQU_sim_85_nside1024_nfil20Mil_pop347543048_mag54321_f95p0.fits
+  135. DustFilaments_TQU_sim_86_nside1024_nfil20Mil_pop118500532_mag54321_f95p0.fits
+  136. DustFilaments_TQU_sim_87_nside1024_nfil20Mil_pop234443209_mag54321_f95p0.fits
+  137. DustFilaments_TQU_sim_88_nside1024_nfil20Mil_pop148595408_mag54321_f95p0.fits
+  138. DustFilaments_TQU_sim_89_nside1024_nfil20Mil_pop124419771_mag54321_f95p0.fits
+  139. DustFilaments_TQU_sim_8_nside1024_nfil20Mil_pop163175110_mag54321_f95p0.fits
+  140. DustFilaments_TQU_sim_90_nside1024_nfil20Mil_pop422558463_mag54321_f95p0.fits
+  141. DustFilaments_TQU_sim_91_nside1024_nfil20Mil_pop14871260_mag54321_f95p0.fits
+  142. DustFilaments_TQU_sim_92_nside1024_nfil20Mil_pop31319808_mag54321_f95p0.fits
+  143. DustFilaments_TQU_sim_93_nside1024_nfil20Mil_pop540101128_mag54321_f95p0.fits
+  144. DustFilaments_TQU_sim_94_nside1024_nfil20Mil_pop178900170_mag54321_f95p0.fits
+  145. DustFilaments_TQU_sim_95_nside1024_nfil20Mil_pop11749570_mag54321_f95p0.fits
+  146. DustFilaments_TQU_sim_96_nside1024_nfil20Mil_pop224359375_mag54321_f95p0.fits
+  147. DustFilaments_TQU_sim_97_nside1024_nfil20Mil_pop144049075_mag54321_f95p0.fits
+  148. DustFilaments_TQU_sim_98_nside1024_nfil20Mil_pop260098012_mag54321_f95p0.fits
+  149. DustFilaments_TQU_sim_99_nside1024_nfil20Mil_pop1930286_mag54321_f95p0.fits
+  150. DustFilaments_TQU_sim_9_nside1024_nfil20Mil_pop207417028_mag54321_f95p0.fits
+
+Initializing patch container for sequential ordering...
+
+Starting processing of 150 files...
+
+================================================================================
+Processing file 1/150: DustFilaments_TQU_sim_100_nside1024_nfil20Mil_pop379421852_mag54321_f95p0.fits
+================================================================================
+Simulation number: 100
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 1280
+Completed processing: DustFilaments_TQU_sim_100_nside1024_nfil20Mil_pop379421852_mag54321_f95p0.fits
+  File 1/150 completed in 9.97 seconds
+
+================================================================================
+Processing file 2/150: DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f95p0.fits
+================================================================================
+Simulation number: 101
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 2560
+Completed processing: DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f95p0.fits
+  File 2/150 completed in 9.58 seconds
+
+================================================================================
+Processing file 3/150: DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f95p0.fits
+================================================================================
+Simulation number: 102
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 3840
+Completed processing: DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f95p0.fits
+  File 3/150 completed in 10.06 seconds
+
+================================================================================
+Processing file 4/150: DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f95p0.fits
+================================================================================
+Simulation number: 103
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 5120
+Completed processing: DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f95p0.fits
+  File 4/150 completed in 9.57 seconds
+
+================================================================================
+Processing file 5/150: DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f95p0.fits
+================================================================================
+Simulation number: 104
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 6400
+Completed processing: DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f95p0.fits
+  File 5/150 completed in 9.78 seconds
+
+================================================================================
+Processing file 6/150: DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f95p0.fits
+================================================================================
+Simulation number: 105
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...

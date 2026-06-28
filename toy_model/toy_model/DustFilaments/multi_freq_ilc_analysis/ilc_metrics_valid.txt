@@ -1,0 +1,24 @@
+ILC Metrics for Valid Dataset
+============================================================
+
+Number of patches analyzed: 20
+Mean MSE: 8.17e-08 ± 7.06e-08
+Median MSE: 5.97e-08
+MSE range: [5.26e-09, 2.91e-07]
+
+Mean MAE: 2.13e-04 ± 1.01e-04
+Median MAE: 2.01e-04
+MAE range: [5.53e-05, 4.33e-04]
+
+Mean relative MSE: 0.0000 ± 0.0000
+Median relative MSE: 0.0000
+Relative MSE range: [0.0000, 0.0000]
+
+Mean spatial correlation: 1.0000 ± 0.0000
+Median spatial correlation: 1.0000
+Spatial correlation range: [1.0000, 1.0000]
+Patches with correlation > 0.9: 20/20 (100.0%)
+Patches with correlation > 0.95: 20/20 (100.0%)
+
+Mean cross power spectrum: 0.0094
+Cross power spectrum range: [0.0000, 0.0385]

@@ -1,0 +1,24 @@
+ILC Metrics for Train Dataset
+============================================================
+
+Number of patches analyzed: 1
+Mean MSE: 1.90e+01 ± 0.00e+00
+Median MSE: 1.90e+01
+MSE range: [1.90e+01, 1.90e+01]
+
+Mean MAE: 4.00e+00 ± 0.00e+00
+Median MAE: 4.00e+00
+MAE range: [4.00e+00, 4.00e+00]
+
+Mean relative MSE: 0.1004 ± 0.0000
+Median relative MSE: 0.1004
+Relative MSE range: [0.1004, 0.1004]
+
+Mean spatial correlation: 0.9911 ± 0.0000
+Median spatial correlation: 0.9911
+Spatial correlation range: [0.9911, 0.9911]
+Patches with correlation > 0.9: 1/1 (100.0%)
+Patches with correlation > 0.95: 1/1 (100.0%)
+
+Mean cross power spectrum: 0.0083
+Cross power spectrum range: [0.0000, 0.0463]

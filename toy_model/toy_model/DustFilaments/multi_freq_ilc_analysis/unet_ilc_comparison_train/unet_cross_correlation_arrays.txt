@@ -1,0 +1,3 @@
+# UNet Cross-Correlation Arrays
+# Format: patch_idx ell_array normalized_nn
+# Columns: patch_idx, ell_1, ell_2, ..., ell_N, norm_corr_1, norm_corr_2, ..., norm_corr_N

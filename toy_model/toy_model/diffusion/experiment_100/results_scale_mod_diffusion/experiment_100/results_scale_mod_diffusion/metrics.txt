@@ -1,0 +1,24 @@
+Metrics for Diffusion model (train_size=100)
+==================================================
+
+Model Configuration:
+Toy model: scale_mod
+Normalization: True
+Inference steps: 50
+
+Subsampling Configuration:
+Subsample size per dataset: 2000
+Total samples used for metrics: 6000
+
+TRAIN SET METRICS (based on 2000 samples):
+MSE: 1.070770
+Correlation: -0.001020
+
+VAL SET METRICS (based on 2000 samples):
+MSE: 0.876050
+Correlation: -0.030631
+
+TEST SET METRICS (based on 2000 samples):
+MSE: 0.953161
+Correlation: 0.049912
+

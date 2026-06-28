@@ -1,0 +1,143 @@
+# =============================================================================
+# ILC_ML: track code, docs, and small text files only (not data or outputs).
+# Strategy: ignore everything by default, then allow specific extensions.
+# =============================================================================
+
+# Ignore all files at any depth
+*
+
+# Allow directory traversal
+!*/
+
+# --- Scripts and source ---
+!*.py
+!*.sh
+!*.slurm
+!Makefile
+!Dockerfile
+!setup.py
+!setup.cfg
+!pyproject.toml
+
+# --- Documentation and config ---
+!*.md
+!*.txt
+!*.tex
+!*.bib
+!*.sty
+!*.cls
+!*.yaml
+!*.yml
+!*.json
+!*.toml
+!*.cfg
+!*.ini
+!*.rst
+!*.csv
+!requirements*.txt
+!environment*.yml
+!.gitignore
+!.gitattributes
+
+# =============================================================================
+# Always exclude (even if extension matches above)
+# =============================================================================
+
+# Git metadata
+.git/
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints/
+
+# IDE and editor
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Vendored dependencies and third-party source trees
+_pydeps/
+fftw-3.3.10/
+fftw-3.3.10.tar.gz
+
+# Slurm / job logs
+slurm-*.out
+*.o[0-9][0-9][0-9][0-9][0-9][0-9][0-9]
+
+# Large data and binary artifacts (371 GB+ in this tree)
+*.npy
+*.npz
+*.fits
+*.fit
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.parquet
+*.feather
+*.arrow
+
+# Images and plots (220k+ PNGs in output dirs)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.pdf
+*.eps
+
+# Audio / video
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# Compiled / binary
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Jupyter notebooks (often 10–100+ MB due to embedded outputs; strip with nbstripout to include)
+*.ipynb
+
+# Large log files
+*.log
+
+# Large training / evaluation outputs (multi-MB text dumps)
+**/training_log.txt
+**/target_squared_vs_mse*.txt
+**/summary_stats_*high_quality_patches.txt
+**/transfer_learning_chat.md
+**/_pydeps/**
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Nested git repos (separate GitHub repos — do not add as gitlinks)
+/DustFilaments/
+/toy_model/toy_model/DustFilaments/new_patches/

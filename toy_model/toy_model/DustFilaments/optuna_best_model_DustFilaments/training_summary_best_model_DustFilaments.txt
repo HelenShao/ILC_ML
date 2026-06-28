@@ -1,0 +1,19 @@
+Training Summary - Best Model from Optuna
+==================================================
+Toy Model: DustFilaments
+Final Validation Loss: 0.255930
+Number of Epochs: 43
+Best Hyperparameters:
+  n_layers: 5
+  base_channels: 64
+  negative_slope: 0.010621737540019525
+  learning_rate: 6.810633046321975e-05
+  weight_decay: 1.9991964879724847e-05
+  batch_size: 32
+  optimizer: AdamW
+  scheduler_factor: 0.5954991689590068
+  scheduler_patience: 6
+  use_augmentation: False
+  dropout_rate: 0.2890842243079519
+
+Training completed at: 2025-08-04 21:54:30.994596

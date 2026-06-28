@@ -1,0 +1,14 @@
+TRAINING SUMMARY
+==================================================
+
+Results for each training size:
+    Size   Best Epoch   Train Loss     Val Loss  Overfit Gap
+------------------------------------------------------------
+     100           49     0.209657     0.767434    -0.557777
+
+==================================================
+Recommended training size: 100
+Reason: Smallest overfitting gap (-0.557777)
+Best validation loss: 0.767434
+Achieved at epoch: 49
+==================================================

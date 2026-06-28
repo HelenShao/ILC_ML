@@ -1,0 +1,12 @@
+TRAINING SUMMARY
+==================================================
+
+Dataset: Full dataset
+Best epoch: 36
+Training loss at best epoch: 0.000314
+Validation loss at best epoch: 0.000359
+Overfitting gap: -0.000045
+
+Final training loss: 0.000141
+Final validation loss: 0.000503
+==================================================

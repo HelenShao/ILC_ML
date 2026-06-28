@@ -1,0 +1,35 @@
+Loading DustFilaments data...
+Input file: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_small.npy
+Target file: /tigress/hshao/DustFilaments_data/concatenated_patches/concatenated_all_patches_large.npy
+Input patches shape: (192000, 128, 128)
+Target patches shape: (192000, 128, 128)
+
+=== DEBUG: Visualization Script Data Inspection ===
+Input data first 5x5 pixels of first patch:
+[[-0.00739633 -0.01371324 -0.01525781 -0.01599412 -0.01776491]
+ [-0.00839769 -0.01775375 -0.02321412 -0.0260553  -0.02293068]
+ [-0.0157644  -0.02620938 -0.03252497 -0.03159788 -0.01881252]
+ [-0.01851832 -0.02510301 -0.02796923 -0.0207792  -0.0027133 ]
+ [-0.01327931 -0.01699321 -0.01682427 -0.00645707  0.00852048]]
+Target data first 5x5 pixels of first patch:
+[[-0.03099898 -0.03091815 -0.03079081 -0.03062775 -0.03043903]
+ [-0.0300253  -0.02985463 -0.02964839 -0.02941759 -0.02917226]
+ [-0.02897896 -0.02872187 -0.02844161 -0.0281492  -0.02785426]
+ [-0.02787819 -0.02754101 -0.02719437 -0.02684888 -0.02651354]
+ [-0.02673008 -0.02632121 -0.02591746 -0.02552883 -0.0251633 ]]
+Input data min/max: -0.104157/0.112409
+Target data min/max: -0.201568/0.173712
+Input data mean/std: -0.000001/0.010975
+Target data mean/std: 0.000217/0.037697
+==================================================
+
+Input data shape: torch.Size([192000, 1, 128, 128])
+Target data shape: torch.Size([192000, 1, 128, 128])
+Data split: Train=153600, Val=19200, Test=19200
+Created data dictionary with:
+  Train: 153600 samples
+  Valid: 19200 samples
+  Test: 19200 samples
+Loading model from: experiment_full_dataset/results_DustFilaments/best_model_51200_6400.pt
+File exists: False
+Error loading model: [Errno 2] No such file or directory: 'experiment_full_dataset/results_DustFilaments/best_model_51200_6400.pt'

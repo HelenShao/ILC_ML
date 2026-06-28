@@ -1,0 +1,15 @@
+UNet vs ILC Comparison Summary: Test Dataset
+============================================================
+
+Number of patches analyzed: 5
+
+ILC CMB Reconstruction:
+  Spatial correlation: 0.9884 ± 0.0092
+  Harmonic correlation: 0.9600 ± 0.0318
+
+UNet Foreground Reconstruction:
+  Spatial correlation: 0.4246 ± 0.3882
+
+UNet CMB Reconstruction:
+  Spatial correlation: 0.8175 ± 0.0613
+  Harmonic correlation: 0.7896 ± 0.0712

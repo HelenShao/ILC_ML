@@ -1,0 +1,11 @@
+Main directory: /scratch/gpfs/hshao/ILC_ML/toy_model/d12
+
+Train: python unet_overfitting_test.py 44 # model: 512 features
+
+Visualize: 
+change line in visualize_results.py: variant = "_128"
+original" variant = ""
+
+in main directory:
+** CHANGE THE X, Y TO INPUT, TARGET IN DATASETS!!
+python visualize_results.py --train_size 44 --model_type d12 --num_samples 10

@@ -1,0 +1,3146 @@
+
+================================================================================
+Processing simulations 101 to 150 at 270 GHz
+FULL MODE: Processing all files
+================================================================================
+Using local data directory: /scratch/gpfs/hshao/ILC_ML/DustFilaments/nside1024/calibrated_sims/multi_freq_output
+Found 50 subdirectories for simulations 101-150
+  sim_112_pop447171536: 1 FITS files at 270 GHz
+  sim_117_pop672015168: 1 FITS files at 270 GHz
+  sim_110_pop75859124: 1 FITS files at 270 GHz
+  sim_113_pop4253667: 1 FITS files at 270 GHz
+  sim_139_pop47536138: 1 FITS files at 270 GHz
+  sim_134_pop81053492: 1 FITS files at 270 GHz
+  sim_143_pop728705692: 1 FITS files at 270 GHz
+  sim_120_pop207210900: 1 FITS files at 270 GHz
+  sim_135_pop28923786: 1 FITS files at 270 GHz
+  sim_106_pop517278346: 1 FITS files at 270 GHz
+  sim_108_pop222358457: 1 FITS files at 270 GHz
+  sim_150_pop166812723: 1 FITS files at 270 GHz
+  sim_142_pop282207966: 1 FITS files at 270 GHz
+  sim_126_pop97192134: 1 FITS files at 270 GHz
+  sim_118_pop400051840: 1 FITS files at 270 GHz
+  sim_146_pop395534524: 1 FITS files at 270 GHz
+  sim_138_pop34439483: 1 FITS files at 270 GHz
+  sim_148_pop616712961: 1 FITS files at 270 GHz
+  sim_111_pop327995736: 1 FITS files at 270 GHz
+  sim_115_pop814056033: 1 FITS files at 270 GHz
+  sim_132_pop30436172: 1 FITS files at 270 GHz
+  sim_101_pop215507736: 1 FITS files at 270 GHz
+  sim_127_pop315156387: 1 FITS files at 270 GHz
+  sim_103_pop118384074: 1 FITS files at 270 GHz
+  sim_123_pop487713780: 1 FITS files at 270 GHz
+  sim_124_pop433806940: 1 FITS files at 270 GHz
+  sim_121_pop559462200: 1 FITS files at 270 GHz
+  sim_102_pop139920846: 1 FITS files at 270 GHz
+  sim_140_pop338064144: 1 FITS files at 270 GHz
+  sim_119_pop204200348: 1 FITS files at 270 GHz
+  sim_141_pop8787548: 1 FITS files at 270 GHz
+  sim_133_pop54551697: 1 FITS files at 270 GHz
+  sim_128_pop489851775: 1 FITS files at 270 GHz
+  sim_105_pop662556500: 1 FITS files at 270 GHz
+  sim_137_pop519025968: 1 FITS files at 270 GHz
+  sim_122_pop276732520: 1 FITS files at 270 GHz
+  sim_109_pop1003224312: 1 FITS files at 270 GHz
+  sim_144_pop62595572: 1 FITS files at 270 GHz
+  sim_149_pop590176230: 1 FITS files at 270 GHz
+  sim_147_pop289389848: 1 FITS files at 270 GHz
+  sim_125_pop93965436: 1 FITS files at 270 GHz
+  sim_130_pop159144700: 1 FITS files at 270 GHz
+  sim_107_pop89221422: 1 FITS files at 270 GHz
+  sim_116_pop390222420: 1 FITS files at 270 GHz
+  sim_129_pop79931400: 1 FITS files at 270 GHz
+  sim_104_pop121973000: 1 FITS files at 270 GHz
+  sim_136_pop604989042: 1 FITS files at 270 GHz
+  sim_114_pop288722200: 1 FITS files at 270 GHz
+  sim_145_pop17552600: 1 FITS files at 270 GHz
+  sim_131_pop59570752: 1 FITS files at 270 GHz
+
+Found 50 FITS files at 270 GHz to process
+Files to be processed:
+  DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f270p0.fits
+
+================================================================================
+FULL MODE: Processing all files
+================================================================================
+Files to be processed:
+  DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f270p0.fits
+  DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f270p0.fits
+
+Sorting files in lexicographic order...
+Files will be processed in this order:
+    1. DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f270p0.fits
+    2. DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f270p0.fits
+    3. DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f270p0.fits
+    4. DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f270p0.fits
+    5. DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f270p0.fits
+    6. DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f270p0.fits
+    7. DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f270p0.fits
+    8. DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f270p0.fits
+    9. DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f270p0.fits
+   10. DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f270p0.fits
+   11. DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f270p0.fits
+   12. DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f270p0.fits
+   13. DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f270p0.fits
+   14. DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f270p0.fits
+   15. DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f270p0.fits
+   16. DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f270p0.fits
+   17. DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f270p0.fits
+   18. DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f270p0.fits
+   19. DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f270p0.fits
+   20. DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f270p0.fits
+   21. DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f270p0.fits
+   22. DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f270p0.fits
+   23. DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f270p0.fits
+   24. DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f270p0.fits
+   25. DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f270p0.fits
+   26. DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f270p0.fits
+   27. DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f270p0.fits
+   28. DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f270p0.fits
+   29. DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f270p0.fits
+   30. DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f270p0.fits
+   31. DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f270p0.fits
+   32. DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f270p0.fits
+   33. DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f270p0.fits
+   34. DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f270p0.fits
+   35. DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f270p0.fits
+   36. DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f270p0.fits
+   37. DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f270p0.fits
+   38. DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f270p0.fits
+   39. DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f270p0.fits
+   40. DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f270p0.fits
+   41. DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f270p0.fits
+   42. DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f270p0.fits
+   43. DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f270p0.fits
+   44. DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f270p0.fits
+   45. DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f270p0.fits
+   46. DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f270p0.fits
+   47. DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f270p0.fits
+   48. DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f270p0.fits
+   49. DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f270p0.fits
+   50. DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f270p0.fits
+
+Initializing patch container for sequential ordering...
+
+Starting processing of 50 files...
+
+================================================================================
+Processing file 1/50: DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f270p0.fits
+================================================================================
+Simulation number: 101
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 1280
+Completed processing: DustFilaments_TQU_sim_101_nside1024_nfil20Mil_pop215507736_mag54321_f270p0.fits
+  File 1/50 completed in 54.28 seconds
+
+================================================================================
+Processing file 2/50: DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f270p0.fits
+================================================================================
+Simulation number: 102
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 2560
+Completed processing: DustFilaments_TQU_sim_102_nside1024_nfil20Mil_pop139920846_mag54321_f270p0.fits
+  File 2/50 completed in 55.62 seconds
+
+================================================================================
+Processing file 3/50: DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f270p0.fits
+================================================================================
+Simulation number: 103
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 3840
+Completed processing: DustFilaments_TQU_sim_103_nside1024_nfil20Mil_pop118384074_mag54321_f270p0.fits
+  File 3/50 completed in 56.51 seconds
+
+================================================================================
+Processing file 4/50: DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f270p0.fits
+================================================================================
+Simulation number: 104
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 5120
+Completed processing: DustFilaments_TQU_sim_104_nside1024_nfil20Mil_pop121973000_mag54321_f270p0.fits
+  File 4/50 completed in 57.45 seconds
+
+================================================================================
+Processing file 5/50: DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f270p0.fits
+================================================================================
+Simulation number: 105
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 6400
+Completed processing: DustFilaments_TQU_sim_105_nside1024_nfil20Mil_pop662556500_mag54321_f270p0.fits
+  File 5/50 completed in 57.83 seconds
+
+================================================================================
+Processing file 6/50: DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f270p0.fits
+================================================================================
+Simulation number: 106
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 7680
+Completed processing: DustFilaments_TQU_sim_106_nside1024_nfil20Mil_pop517278346_mag54321_f270p0.fits
+  File 6/50 completed in 57.79 seconds
+
+================================================================================
+Processing file 7/50: DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f270p0.fits
+================================================================================
+Simulation number: 107
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 8960
+Completed processing: DustFilaments_TQU_sim_107_nside1024_nfil20Mil_pop89221422_mag54321_f270p0.fits
+  File 7/50 completed in 57.76 seconds
+
+================================================================================
+Processing file 8/50: DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f270p0.fits
+================================================================================
+Simulation number: 108
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 10240
+Completed processing: DustFilaments_TQU_sim_108_nside1024_nfil20Mil_pop222358457_mag54321_f270p0.fits
+  File 8/50 completed in 57.82 seconds
+
+================================================================================
+Processing file 9/50: DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f270p0.fits
+================================================================================
+Simulation number: 109
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 11520
+Completed processing: DustFilaments_TQU_sim_109_nside1024_nfil20Mil_pop1003224312_mag54321_f270p0.fits
+  File 9/50 completed in 58.33 seconds
+
+================================================================================
+Processing file 10/50: DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f270p0.fits
+================================================================================
+Simulation number: 110
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 12800
+Completed processing: DustFilaments_TQU_sim_110_nside1024_nfil20Mil_pop75859124_mag54321_f270p0.fits
+  File 10/50 completed in 58.23 seconds
+
+================================================================================
+Processing file 11/50: DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f270p0.fits
+================================================================================
+Simulation number: 111
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 14080
+Completed processing: DustFilaments_TQU_sim_111_nside1024_nfil20Mil_pop327995736_mag54321_f270p0.fits
+  File 11/50 completed in 58.36 seconds
+
+================================================================================
+Processing file 12/50: DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f270p0.fits
+================================================================================
+Simulation number: 112
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 15360
+Completed processing: DustFilaments_TQU_sim_112_nside1024_nfil20Mil_pop447171536_mag54321_f270p0.fits
+  File 12/50 completed in 58.50 seconds
+
+================================================================================
+Processing file 13/50: DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f270p0.fits
+================================================================================
+Simulation number: 113
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 16640
+Completed processing: DustFilaments_TQU_sim_113_nside1024_nfil20Mil_pop4253667_mag54321_f270p0.fits
+  File 13/50 completed in 58.09 seconds
+
+================================================================================
+Processing file 14/50: DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f270p0.fits
+================================================================================
+Simulation number: 114
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 17920
+Completed processing: DustFilaments_TQU_sim_114_nside1024_nfil20Mil_pop288722200_mag54321_f270p0.fits
+  File 14/50 completed in 57.97 seconds
+
+================================================================================
+Processing file 15/50: DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f270p0.fits
+================================================================================
+Simulation number: 115
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 19200
+Completed processing: DustFilaments_TQU_sim_115_nside1024_nfil20Mil_pop814056033_mag54321_f270p0.fits
+  File 15/50 completed in 58.05 seconds
+
+================================================================================
+Processing file 16/50: DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f270p0.fits
+================================================================================
+Simulation number: 116
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 20480
+Completed processing: DustFilaments_TQU_sim_116_nside1024_nfil20Mil_pop390222420_mag54321_f270p0.fits
+  File 16/50 completed in 57.78 seconds
+
+================================================================================
+Processing file 17/50: DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f270p0.fits
+================================================================================
+Simulation number: 117
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 21760
+Completed processing: DustFilaments_TQU_sim_117_nside1024_nfil20Mil_pop672015168_mag54321_f270p0.fits
+  File 17/50 completed in 57.82 seconds
+
+================================================================================
+Processing file 18/50: DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f270p0.fits
+================================================================================
+Simulation number: 118
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 23040
+Completed processing: DustFilaments_TQU_sim_118_nside1024_nfil20Mil_pop400051840_mag54321_f270p0.fits
+  File 18/50 completed in 57.91 seconds
+
+================================================================================
+Processing file 19/50: DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f270p0.fits
+================================================================================
+Simulation number: 119
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 24320
+Completed processing: DustFilaments_TQU_sim_119_nside1024_nfil20Mil_pop204200348_mag54321_f270p0.fits
+  File 19/50 completed in 58.22 seconds
+
+================================================================================
+Processing file 20/50: DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f270p0.fits
+================================================================================
+Simulation number: 120
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 25600
+Completed processing: DustFilaments_TQU_sim_120_nside1024_nfil20Mil_pop207210900_mag54321_f270p0.fits
+  File 20/50 completed in 58.15 seconds
+
+================================================================================
+Processing file 21/50: DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f270p0.fits
+================================================================================
+Simulation number: 121
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 26880
+Completed processing: DustFilaments_TQU_sim_121_nside1024_nfil20Mil_pop559462200_mag54321_f270p0.fits
+  File 21/50 completed in 58.07 seconds
+
+================================================================================
+Processing file 22/50: DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f270p0.fits
+================================================================================
+Simulation number: 122
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 28160
+Completed processing: DustFilaments_TQU_sim_122_nside1024_nfil20Mil_pop276732520_mag54321_f270p0.fits
+  File 22/50 completed in 58.04 seconds
+
+================================================================================
+Processing file 23/50: DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f270p0.fits
+================================================================================
+Simulation number: 123
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 29440
+Completed processing: DustFilaments_TQU_sim_123_nside1024_nfil20Mil_pop487713780_mag54321_f270p0.fits
+  File 23/50 completed in 58.02 seconds
+
+================================================================================
+Processing file 24/50: DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f270p0.fits
+================================================================================
+Simulation number: 124
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 30720
+Completed processing: DustFilaments_TQU_sim_124_nside1024_nfil20Mil_pop433806940_mag54321_f270p0.fits
+  File 24/50 completed in 58.53 seconds
+
+================================================================================
+Processing file 25/50: DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f270p0.fits
+================================================================================
+Simulation number: 125
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 32000
+Completed processing: DustFilaments_TQU_sim_125_nside1024_nfil20Mil_pop93965436_mag54321_f270p0.fits
+  File 25/50 completed in 58.61 seconds
+
+================================================================================
+Processing file 26/50: DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f270p0.fits
+================================================================================
+Simulation number: 126
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 33280
+Completed processing: DustFilaments_TQU_sim_126_nside1024_nfil20Mil_pop97192134_mag54321_f270p0.fits
+  File 26/50 completed in 58.41 seconds
+
+================================================================================
+Processing file 27/50: DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f270p0.fits
+================================================================================
+Simulation number: 127
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 34560
+Completed processing: DustFilaments_TQU_sim_127_nside1024_nfil20Mil_pop315156387_mag54321_f270p0.fits
+  File 27/50 completed in 58.49 seconds
+
+================================================================================
+Processing file 28/50: DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f270p0.fits
+================================================================================
+Simulation number: 128
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 35840
+Completed processing: DustFilaments_TQU_sim_128_nside1024_nfil20Mil_pop489851775_mag54321_f270p0.fits
+  File 28/50 completed in 58.30 seconds
+
+================================================================================
+Processing file 29/50: DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f270p0.fits
+================================================================================
+Simulation number: 129
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 37120
+Completed processing: DustFilaments_TQU_sim_129_nside1024_nfil20Mil_pop79931400_mag54321_f270p0.fits
+  File 29/50 completed in 58.60 seconds
+
+================================================================================
+Processing file 30/50: DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f270p0.fits
+================================================================================
+Simulation number: 130
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 38400
+Completed processing: DustFilaments_TQU_sim_130_nside1024_nfil20Mil_pop159144700_mag54321_f270p0.fits
+  File 30/50 completed in 58.60 seconds
+
+================================================================================
+Processing file 31/50: DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f270p0.fits
+================================================================================
+Simulation number: 131
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 39680
+Completed processing: DustFilaments_TQU_sim_131_nside1024_nfil20Mil_pop59570752_mag54321_f270p0.fits
+  File 31/50 completed in 58.73 seconds
+
+================================================================================
+Processing file 32/50: DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f270p0.fits
+================================================================================
+Simulation number: 132
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 40960
+Completed processing: DustFilaments_TQU_sim_132_nside1024_nfil20Mil_pop30436172_mag54321_f270p0.fits
+  File 32/50 completed in 58.47 seconds
+
+================================================================================
+Processing file 33/50: DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f270p0.fits
+================================================================================
+Simulation number: 133
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 42240
+Completed processing: DustFilaments_TQU_sim_133_nside1024_nfil20Mil_pop54551697_mag54321_f270p0.fits
+  File 33/50 completed in 58.53 seconds
+
+================================================================================
+Processing file 34/50: DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f270p0.fits
+================================================================================
+Simulation number: 134
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 43520
+Completed processing: DustFilaments_TQU_sim_134_nside1024_nfil20Mil_pop81053492_mag54321_f270p0.fits
+  File 34/50 completed in 58.51 seconds
+
+================================================================================
+Processing file 35/50: DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f270p0.fits
+================================================================================
+Simulation number: 135
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 44800
+Completed processing: DustFilaments_TQU_sim_135_nside1024_nfil20Mil_pop28923786_mag54321_f270p0.fits
+  File 35/50 completed in 58.30 seconds
+
+================================================================================
+Processing file 36/50: DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f270p0.fits
+================================================================================
+Simulation number: 136
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 46080
+Completed processing: DustFilaments_TQU_sim_136_nside1024_nfil20Mil_pop604989042_mag54321_f270p0.fits
+  File 36/50 completed in 58.14 seconds
+
+================================================================================
+Processing file 37/50: DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f270p0.fits
+================================================================================
+Simulation number: 137
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 47360
+Completed processing: DustFilaments_TQU_sim_137_nside1024_nfil20Mil_pop519025968_mag54321_f270p0.fits
+  File 37/50 completed in 58.22 seconds
+
+================================================================================
+Processing file 38/50: DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f270p0.fits
+================================================================================
+Simulation number: 138
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 48640
+Completed processing: DustFilaments_TQU_sim_138_nside1024_nfil20Mil_pop34439483_mag54321_f270p0.fits
+  File 38/50 completed in 58.42 seconds
+
+================================================================================
+Processing file 39/50: DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f270p0.fits
+================================================================================
+Simulation number: 139
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 49920
+Completed processing: DustFilaments_TQU_sim_139_nside1024_nfil20Mil_pop47536138_mag54321_f270p0.fits
+  File 39/50 completed in 58.07 seconds
+
+================================================================================
+Processing file 40/50: DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f270p0.fits
+================================================================================
+Simulation number: 140
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 51200
+Completed processing: DustFilaments_TQU_sim_140_nside1024_nfil20Mil_pop338064144_mag54321_f270p0.fits
+  File 40/50 completed in 57.87 seconds
+
+================================================================================
+Processing file 41/50: DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f270p0.fits
+================================================================================
+Simulation number: 141
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 52480
+Completed processing: DustFilaments_TQU_sim_141_nside1024_nfil20Mil_pop8787548_mag54321_f270p0.fits
+  File 41/50 completed in 57.86 seconds
+
+================================================================================
+Processing file 42/50: DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f270p0.fits
+================================================================================
+Simulation number: 142
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 53760
+Completed processing: DustFilaments_TQU_sim_142_nside1024_nfil20Mil_pop282207966_mag54321_f270p0.fits
+  File 42/50 completed in 58.28 seconds
+
+================================================================================
+Processing file 43/50: DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f270p0.fits
+================================================================================
+Simulation number: 143
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 55040
+Completed processing: DustFilaments_TQU_sim_143_nside1024_nfil20Mil_pop728705692_mag54321_f270p0.fits
+  File 43/50 completed in 58.29 seconds
+
+================================================================================
+Processing file 44/50: DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f270p0.fits
+================================================================================
+Simulation number: 144
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 56320
+Completed processing: DustFilaments_TQU_sim_144_nside1024_nfil20Mil_pop62595572_mag54321_f270p0.fits
+  File 44/50 completed in 57.85 seconds
+
+================================================================================
+Processing file 45/50: DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f270p0.fits
+================================================================================
+Simulation number: 145
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 57600
+Completed processing: DustFilaments_TQU_sim_145_nside1024_nfil20Mil_pop17552600_mag54321_f270p0.fits
+  File 45/50 completed in 57.46 seconds
+
+================================================================================
+Processing file 46/50: DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f270p0.fits
+================================================================================
+Simulation number: 146
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 58880
+Completed processing: DustFilaments_TQU_sim_146_nside1024_nfil20Mil_pop395534524_mag54321_f270p0.fits
+  File 46/50 completed in 57.25 seconds
+
+================================================================================
+Processing file 47/50: DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f270p0.fits
+================================================================================
+Simulation number: 147
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 60160
+Completed processing: DustFilaments_TQU_sim_147_nside1024_nfil20Mil_pop289389848_mag54321_f270p0.fits
+  File 47/50 completed in 57.13 seconds
+
+================================================================================
+Processing file 48/50: DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f270p0.fits
+================================================================================
+Simulation number: 148
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 61440
+Completed processing: DustFilaments_TQU_sim_148_nside1024_nfil20Mil_pop616712961_mag54321_f270p0.fits
+  File 48/50 completed in 57.54 seconds
+
+================================================================================
+Processing file 49/50: DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f270p0.fits
+================================================================================
+Simulation number: 149
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 62720
+Completed processing: DustFilaments_TQU_sim_149_nside1024_nfil20Mil_pop590176230_mag54321_f270p0.fits
+  File 49/50 completed in 57.62 seconds
+
+================================================================================
+Processing file 50/50: DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f270p0.fits
+================================================================================
+Simulation number: 150
+
+Basic Information:
+Nside: 1024
+Number of pixels: 12582912
+lmax: 2000
+Computing alms...
+Generating B map...
+Projecting map to patches...
+Nside: 1024
+Number of pixels: 12582912
+lmax:  2000
+3
+3.435486411817406
+car:{cdelt:[-0.05,0.05],crval:[0.025,0],crpix:[3600.50,1801.00]}
+generating x grid
+32.26 perc completed
+64.52 perc completed
+Projecting B map...
+3.23 % Done
+6.45 % Done
+9.68 % Done
+12.90 % Done
+16.13 % Done
+19.35 % Done
+22.58 % Done
+25.81 % Done
+29.03 % Done
+32.26 % Done
+35.48 % Done
+38.71 % Done
+41.94 % Done
+45.16 % Done
+48.39 % Done
+51.61 % Done
+54.84 % Done
+58.06 % Done
+61.29 % Done
+64.52 % Done
+67.74 % Done
+70.97 % Done
+74.19 % Done
+77.42 % Done
+80.65 % Done
+83.87 % Done
+87.10 % Done
+90.32 % Done
+93.55 % Done
+projecting caps
+Extracting patches...
+Added 1280 patches from this file
+Total patches so far: 64000
+Completed processing: DustFilaments_TQU_sim_150_nside1024_nfil20Mil_pop166812723_mag54321_f270p0.fits
+  File 50/50 completed in 57.30 seconds
+
+================================================================================
+TIMING SUMMARY
+================================================================================
+Total processing time: 2896.02 seconds (48.27 minutes)
+Number of files processed: 50
+Average time per file: 57.92 seconds (0.97 minutes)
+================================================================================
+
+================================================================================
+Processing results
+================================================================================
+Patches shape: (64000, 128, 128)
+
+================================================================================
+Saving results
+================================================================================
+Using local directory: /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments
+Saved sim101-150_freq270_all_patches.npy in /scratch/gpfs/hshao/ILC_ML/toy_model/DustFilaments
+Patches shape: (64000, 128, 128)
+
+================================================================================
+FULL DATASET PROCESSING COMPLETED FOR SIMULATIONS 101-150 AT 270 GHz!
+================================================================================

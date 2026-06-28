@@ -1,0 +1,25 @@
+Cross Spectrum Analysis Summary
+========================================
+
+Model path: ./experiment_full_dataset/results_DustFilaments/best_model_153600_19200.pt
+Dataset split: test
+Dataset size: 19200
+Delta ell: 50
+Ell cutoff: 200
+Nside: 1024
+Stamp size pixels: 128
+
+Number of ell bins: 4
+Ell range: 25.0 to 175.0
+
+Mean cross spectrum statistics:
+  Mean: 0.489851
+  Std: 0.205683
+  Min: 0.277281
+  Max: 0.827081
+
+Standard deviation statistics:
+  Mean: 0.291901
+  Std: 0.018894
+  Min: 0.260663
+  Max: 0.308137

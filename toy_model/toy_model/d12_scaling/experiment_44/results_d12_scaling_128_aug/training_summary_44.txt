@@ -1,0 +1,12 @@
+TRAINING SUMMARY
+==================================================
+
+Training size: 44
+Best epoch: 119
+Training loss at best epoch: 7.932023
+Validation loss at best epoch: 0.015415
+Overfitting gap: 7.916608
+
+Final training loss: 7.131829
+Final validation loss: 0.673581
+==================================================
